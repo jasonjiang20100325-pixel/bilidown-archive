@@ -1,0 +1,7 @@
+*.db
+*.db-*
+download/
+*.log
+*.exe
+*.zip
+.env
